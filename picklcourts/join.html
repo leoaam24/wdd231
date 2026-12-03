@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PicklCourts — Join</title>
+    <meta name="description"
+        content="Join page for PicklCourts in WDD 231: Web Frontend Development at Brigham Young University - Idaho">
+    <meta name="author" content="Leo Alfred A. Mosquera">
+    <meta property="og:title" content="PicklCourts — Join Page">
+    <meta property="og:description"
+        content="Join page for PicklCourts in WDD 231: Web Frontend Development at Brigham Young University - Idaho">
+    <meta property="og:image" content="https://leoaam24.github.io/wdd231/chamber/images/dcccii.webp">
+    <meta property="og:url" content="https://leoaam24.github.io/wdd231/chamber/join">
+
+    <link rel="icon" href="./favicon.ico">
+
+    <link rel="stylesheet" href="./styles/normalize.css">
+    <link rel="stylesheet" href="./styles/small.css">
+    <link rel="stylesheet" href="./styles/larger.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,100..900;1,100..900&family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap"
+        rel="stylesheet" media="print">
+    <script src="./scripts/base.js" defer></script>
+    <script type="module" src="./scripts/join.mjs"></script>
+</head>
+
+<body>
+    <header>
+        <div id="websiteBrand">
+            <img src="./images/logo.webp" alt="PicklCourts Logo" width="160" height="160">
+            <span id="websiteTitle">PicklCourts</span>
+        </div>
+        <span id="hmbrgrBtn" class=".hmbrgrBtn open"></span>
+    </header>
+    <span id="visitorStatus"></span>
+    <nav class="nav open">
+        <ol>
+            <li><a href="./index.html" class="navItem">Home</a></li>
+            <li><a href="./directory.html" class="navItem">Directory</a></li>
+            <li><a href="./join.html" class="navItem current">Join</a></li>
+        </ol>
+    </nav>
+    <main class="join">
+        <h1>JOIN US</h1>
+        <div id="form-container">
+            <form method="get" action="thankyou.html">
+                <fieldset class="fieldset-box">
+                    <legend>Applicant Information</legend>
+                    <label class="top">First Name<input type="text" id="fname" name="fname" autofocus
+                            autocomplete="given-name" title="Your First Name" required></label>
+                    <label class="top">Last Name<input type="text" id="lname" name="lname" autocomplete="family-name"
+                            title="Your Last Name" required></label>
+                    <label class="top">Email<input type="email" id="email" name="email" placeholder="email@email.com"
+                            autocomplete="email" title="Your Email" required></label>
+                    <label class="top">Phone<input type="tel" id="phone" name="phone" autocomplete="tel"
+                            title="A Phone Number with dashes" required></label>
+                </fieldset>
+                <fieldset class="fieldset-box">
+                    <legend>Membership Application</legend>
+                    <div id="membershipSelector">Membership Level</div>
+                    <label class="sbs" data-tier="free"><input type="radio" id="r1" name="level" value="free">Free
+                        Membership</label>
+                    <label class="sbs" data-tier="regular"><input type="radio" id="r2" name="level"
+                            value="regular">Regular
+                        Membership</label>
+                    <label class="sbs" data-tier="premium"><input type="radio" id="r3" name="level"
+                            value="premium">Premium
+                        Membership</label>
+                    <input type="hidden" id="timestamp" name="timestamp">
+                </fieldset>
+                <input type="submit" value="Register Now" class="submitBtn" id="submitBtn">
+            </form>
+        </div>
+        <dialog id="membershipModal"></dialog>
+    </main>
+    <footer>
+        <div id="nameAndContacts">
+            <p><strong>PicklCourts</strong></p>
+            <p>Your One-Stop Hub for Your Pickleball Court Needs</p>
+            <p>info@picklcourts.com</p>
+            <p>+63 ​(82) 222-1402 / (28) / 226-4433​</p>
+        </div>
+        <div id="socials">
+            <a href="https://github.com/leoaam24/wdd231"><img src="./images/github.svg" alt="github-icon"
+                    width="50"></a>
+            <a href="https://www.linkedin.com/in/leo-alfred-mosquera-005425144/"><img src="./images/linkedin.svg"
+                    alt="linkedIn-icon" width="50"></a>
+            <a href="https://www.facebook.com/leoaam24/"><img src="./images/facebook.svg" alt="facebook-icon"
+                    width="50"></a>
+        </div>
+        <div id="devInfo">
+            <p>WDD231 Class Project</p>
+            <p>Leo Alfred A. Mosquera</p>
+            <p>© <span id="currentyear"></span> PicklCourts</p>
+            <p>Last Modification: <span id="lastModified"></span></p>
+        </div>
+    </footer>
+</body>
+
+</html>

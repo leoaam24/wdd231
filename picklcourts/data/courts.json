@@ -1,0 +1,107 @@
+[
+    {
+        "name": "Pickleball Point Sports Center",
+        "address": "Q92F+GJC, Digos City, Davao del Sur",
+        "website": "https://pickleboard.co/ph/courts/davao-region/digos/pickleball-point-sports-center",
+        "contact_info": "+639853437394",
+        "image": "./images/pickleballpoint.webp"
+    },
+    {
+        "name": "Pickle Cafe",
+        "address": "Digos City, Davao del Sur",
+        "website": "https://courtspace.app/v/pickle-cafe",
+        "contact_info": "0919 294 3687 / donjuanito.duay@gmail.com",
+        "image": "./images/picklecafe.webp"
+    },
+    {
+        "name": "Pickle Farm Digos",
+        "address": "Purok Rose, Brgy San Miguel, Digos City, Davao del Sur",
+        "website": "https://picklehub.ph/pickle-farm-digos",
+        "contact_info": "09912050018",
+        "image": "./images/picklefarm.webp"
+    },
+    {
+        "name": "Durian Pickleball House",
+        "address": "R. Magsaysay St, Calinan District, Davao City, Davao del Sur",
+        "website": "https://picklehub.ph",
+        "contact_info": "+639063592917",
+        "image": "./images/durianpickleball.webp"
+    },
+    {
+        "name": "Pick-A-Boo Pickleball Davao",
+        "address": "Jade Street, Talomo, Davao City, Davao del Sur",
+        "website": "https://picklehub.ph",
+        "contact_info": "+19676573446",
+        "image": "./images/pickaboo.webp"
+    },
+    {
+        "name": "CROSSCOURT | DOWNTOWNE",
+        "address": "Purok-7 V-Mapa Street, Brgy. 12-B (Pob. District), Davao City, Davao del Sur",
+        "website": "https://picklehub.ph/crosscourt-downtowne",
+        "contact_info": "+639776532242",
+        "image": "https://picklehub.ph/crosscourt-downtowne"
+    },
+    {
+        "name": "Davao Pickleyard",
+        "address": "Warehouse #3, Cabantian, Davao City, Davao del Sur",
+        "website": "https://picklehub.ph/davao-pickleyard",
+        "contact_info": "+639985100269",
+        "image": "./images/pickleyard.webp"
+    },
+    {
+        "name": "Pickleball Kitchen Monsta Davao",
+        "address": "Greenhills Subdivision, Davao-Bukidnon Road, Talomo, Davao City, Davao del Sur",
+        "website": "https://facebook.com",
+        "contact_info": "+109243831618",
+        "image": "./images/picklemonsta.webp"
+    },
+    {
+        "name": "Prime Pickleball Davao",
+        "address": "C. P. Garcia Hwy, Buhangin, Davao City, Davao del Sur",
+        "website": "https://facebook.com",
+        "contact_info": "+109498680536",
+        "image": "./images/primepickle.webp"
+    },
+    {
+        "name": "PickleTown",
+        "address": "Block 3, Carmelite Rd., Bajada, Davao City, Davao del Sur",
+        "website": "https://facebook.com",
+        "contact_info": "+109277258015",
+        "image": "./images/pickletown.webp"
+    },
+    {
+        "name": "Guadalupe Pickleball",
+        "address": "Guadalupe Village, Lanang, Davao City, Davao del Sur",
+        "website": "https://facebook.com",
+        "contact_info": "+109178091759",
+        "image": "./images/guadalupepickleball.webp"
+    },
+    {
+        "name": "J&P Pickleball Academy",
+        "address": "Pancubila Street, Barangay San Isidro, General Santos City",
+        "website": "https://jpacademy.bookingdyno.com",
+        "contact_info": null,
+        "image": "./images/jandppickleball.webp"
+    },
+    {
+        "name": "Dinkwondo Pickleball Hub",
+        "address": "NSLA Road, beside Triple J Motorcycle and Bicycle Parts, General Santos City, South Cotabato",
+        "website": "https://picklehub.ph/dinkwondo-pickleball-hub",
+        "contact_info": "+63 991 819 2557",
+        "image": "./images/dinkwondo.webp"
+    },
+    {
+        "name": "Don Ricardo Chocolate Factory - Pickleball Court",
+        "address": "Lot 146, Prk. Mayug Ext., Brgy. Tambler, General Santos City",
+        "website": "https://www.facebook.com/DonRicardoChocolates.Gensan",
+        "contact_info": "09951865808",
+        "image": "./images/donricardo.webp"
+    },
+    {
+        "name": "Triangle Centre Court | Pickleball Courts Gensan",
+        "address": "Prk 3, Leocadio Jagna St, General Santos City (Dadiangas), 9500 South Cotabato",
+        "website": "https://trianglecentrecourt.com",
+        "contact_info": "0918 948 3861",
+        "image": "./images/trianglecentre.webp"
+    }
+]

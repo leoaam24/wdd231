@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PicklCourts — Home</title>
+    <meta name="description"
+        content="Home page for PicklCourts in WDD 231: Web Frontend Development at Brigham Young University - Idaho">
+    <meta name="author" content="Leo Alfred A. Mosquera">
+    <meta property="og:title" content="PicklCourts — Home Page">
+    <meta property="og:description"
+        content="Home page for PicklCourts in WDD 231: Web Frontend Development at Brigham Young University - Idaho">
+    <meta property="og:image" content="#">
+    <meta property="og:url" content="#">
+
+    <link rel="icon" href="favicon.ico">
+
+    <link rel="stylesheet" href="./styles/normalize.css">
+    <link rel="stylesheet" href="./styles/small.css">
+    <link rel="stylesheet" href="./styles/larger.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,100..900;1,100..900&family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap"
+        rel="stylesheet" media="print">
+    <script src="./scripts/base.js" defer></script>
+    <script type="module" src="./scripts/weatherapi.mjs"></script>
+</head>
+
+<body>
+    <header>
+        <div id="websiteBrand">
+            <img src="./images/logo.webp" alt="PicklCourts Logo" width="160" height="160">
+            <span id="websiteTitle">PicklCourts</span>
+        </div>
+        <span id="hmbrgrBtn" class=".hmbrgrBtn open"></span>
+        <span id="visitorStatus"></span>
+    </header>
+    <nav class="nav open">
+        <ol>
+            <li><a href="./index.html" class="navItem current">Home</a></li>
+            <li><a href="./directory.html" class="navItem">Directory</a></li>
+            <li><a href="./join.html" class="navItem">Join</a></li>
+        </ol>
+    </nav>
+    <main class="home">
+        <h1>Find Your Court, Play Your Game! </h1>
+        <div id="hero-container">
+            <img id="heroImage" src="./images/hero-image.webp" alt="vector image of davao city">
+            <a href="./join.html"><button id="joinBtn">Become a member</button></a>
+        </div>
+
+        <section id="maps">
+            <h2>Courts Near You</h2>
+            <iframe id="gmaps" width="600" height="450" style="border:0" loading="lazy" allowfullscreen
+                src="https://www.google.com/maps/embed/v1/search?q=Pickleball%20Courts%2C%20Digos&key=AIzaSyClrVjmmVXRdg-TWmNBZUdxP3tG4K0-zyM"></iframe>
+        </section>
+
+
+        <div id="weatherAndSpotlightContainer">
+            <h2>Check the Weather</h2>
+            <section id="weather-info">
+                <h3>Weather Today</h3>
+                <hr>
+                <h4><span id="temp-value"></span> ºC</h4>
+                <img src="#" alt="weather-placeholder" id="weatherImg">
+                <h4><span id="weather-condition"></span></h4>
+            </section>
+            <h2>Weather Next Few Days</h2>
+            <div class="weather-info-2">
+                <div id="advanceWeather">
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div id="nameAndContacts">
+            <p><strong>PicklCourts</strong></p>
+            <p>Your One-Stop Hub for Your Pickleball Court Needs</p>
+            <p>info@picklcourts.com</p>
+            <p>+63 ​(82) 222-1402 / (28) / 226-4433​</p>
+        </div>
+        <div id="socials">
+            <a href="https://github.com/leoaam24/wdd231"><img src="./images/github.svg" alt="github-icon"
+                    width="50"></a>
+            <a href="https://www.linkedin.com/in/leo-alfred-mosquera-005425144/"><img src="./images/linkedin.svg"
+                    alt="linkedIn-icon" width="50"></a>
+            <a href="https://www.facebook.com/leoaam24/"><img src="./images/facebook.svg" alt="facebook-icon"
+                    width="50"></a>
+        </div>
+        <div id="devInfo">
+            <p>WDD231 Class Project</p>
+            <p>Leo Alfred A. Mosquera</p>
+            <p>© <span id="currentyear"></span> PicklCourts</p>
+            <p>Last Modification: <span id="lastModified"></span></p>
+        </div>
+    </footer>
+</body>
+
+</html>
