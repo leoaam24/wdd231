@@ -1,9 +1,9 @@
+import { tiers } from "../data/tiers.mjs";
 const membershipTier = document.querySelectorAll(".sbs");
 const membershipModal = document.querySelector('#membershipModal');
 const timestamp = document.querySelector('#timestamp');
 const date = new Date;
 
-let tierData;
 
 
 
@@ -42,28 +42,19 @@ function displayTierInfo(tierData) {
 
 }
 
-async function getTierData() {
-    const response = await fetch("../data/tiers.json");
-    tierData = await response.json();
-    if (!response.ok) {
-        throw new Error('Trouble in fetching data');
-    }
-}
-
-
 
 membershipTier.forEach((chunk) => {
     const radio = chunk.querySelector('input[type="radio');
     radio.addEventListener('change', () => {
         switch (chunk.dataset.tier) {
             case "free":
-                displayTierInfo(tierData[0]);
+                displayTierInfo(tiers[0]);
                 break;
             case "regular":
-                displayTierInfo(tierData[1]);
+                displayTierInfo(tiers[1]);
                 break;
             case "premium":
-                displayTierInfo(tierData[2]);
+                displayTierInfo(tiers[2]);
                 break;
             default:
                 console.log('Selected Tier is Not Recognized');
@@ -75,6 +66,5 @@ membershipTier.forEach((chunk) => {
 timestamp.value = date.toString();
 
 
-getTierData();
 
 

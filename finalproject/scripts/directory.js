@@ -45,6 +45,7 @@ const buildDirectory = (data) => {
 
         //Fill-out logo
         courtLogo.setAttribute('src', chunk.image);
+        courtLogo.setAttribute('loading', 'lazy');
         courtLogo.setAttribute('alt', `${chunk.businessname} logo`);
         contactInfo.setAttribute('width', '200');
         contactInfo.setAttribute('height', '200');

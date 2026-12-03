@@ -19,6 +19,7 @@ function buildAreaCards(data) {
         areaTitle.setAttribute('class', 'interestTitle');
         address.setAttribute('class', 'interestAddress');
         img.setAttribute('class', 'interestImg');
+        img.setAttribute('loading', 'lazy');
         img.setAttribute('alt', `photo of ${chunk.name}`);
         descp.setAttribute('class', 'interestDescription');
         btn.setAttribute('class', 'interestBtn');
