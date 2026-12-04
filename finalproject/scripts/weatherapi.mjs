@@ -7,7 +7,7 @@ if (weatherInfo) {
     const advanceDays = document.querySelector('#advanceWeather');
 
 
-    const url = 'https://api.openweathermap.org/data/2.5/weather?q=Digos&appid=2a4b1a24eb793a6e0322abadb8e01f64&units=metric';
+    const url = 'https://api.openweathermap.org/data/2.5/weather?q=Digos&appid=aca36999e02b50adb79a4da663d6a429&units=metric';
     const weatherdays = 'https://api.openweathermap.org/data/4.0/onecall/timeline/1day?lat=6.7575&lon=125.3524&appid=7e89d910723078244731426aa55e2067&units=metric'
 
     async function apiFetch() {
@@ -28,13 +28,15 @@ if (weatherInfo) {
     async function apiFetchmanydays() {
         try {
             const response = await fetch(weatherdays);
-            if (response.ok) {
-                const data = await response.json();
+            const data = await response.json();
+            if (!response.ok) {
+                console.log9
+                throw Error(await response.text);
+            } else {
                 // console.table(data); // this is for testing the call
                 displayAdvance(data.data)
-            } else {
-                throw Error(await response.text);
             }
+
         } catch (error) {
             console.log(error);
         }
