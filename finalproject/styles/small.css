@@ -273,9 +273,6 @@ main h2 {
 
 #heroImage {
     box-shadow: 0 10px 15px -10px #d5d5d5;
-}
-
-#heroImage {
     object-fit: cover;
     max-width: 100%;
     min-width: 0%;
