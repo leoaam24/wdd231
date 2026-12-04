@@ -719,6 +719,17 @@ footer {
     line-height: 1;
 }
 
+#demoVideoLink::before {
+    content: "📽️";
+}
+
+#demoVideoLink {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 900;
+    cursor: pointer;
+}
+
 footer>* {
     margin: 10px 20px;
 }
